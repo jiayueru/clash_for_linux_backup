@@ -1,0 +1,473 @@
+2025/05/14 Wed 18:30:48.852559 [5813 10739128][INFO] SubConverter v0.7.2 starting up..
+]0;SubConverter v0.7.22025/05/14 Wed 18:30:48.880378 [5813 10739128][INFO] Reading preference settings...
+2025/05/14 Wed 18:30:48.942943 [5813 10739128][INFO] Updating ruleset url 'rules/LocalAreaNetwork.list' with group '🎯 全球直连'.
+2025/05/14 Wed 18:30:48.957891 [5813 10739128][INFO] Updating ruleset url 'rules/MSServices.list' with group 'Ⓜ️ 微软服务'.
+2025/05/14 Wed 18:30:48.966102 [5813 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Unbreak.list' with group '🎯 全球直连'.
+2025/05/14 Wed 18:30:48.998821 [5813 10739128][INFO] Updating ruleset url 'rules/NobyDa/Surge/AdRule.list' with group '🛑 全球拦截'.
+2025/05/14 Wed 18:30:49.029357 [5813 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Guard/Hijacking.list' with group '🛑 全球拦截'.
+2025/05/14 Wed 18:30:49.036584 [5813 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/StreamingMedia/Video/Netflix.list' with group '🎥 NETFLIX'.
+2025/05/14 Wed 18:30:49.059910 [5813 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/StreamingMedia/Streaming.list' with group '🌍 国外媒体'.
+2025/05/14 Wed 18:30:49.067244 [5813 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/Bilibili.list' with group '🌏 国内媒体'.
+2025/05/14 Wed 18:30:49.109903 [5813 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/iQiyi.list' with group '🌏 国内媒体'.
+2025/05/14 Wed 18:30:49.118523 [5813 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/Letv.list' with group '🌏 国内媒体'.
+2025/05/14 Wed 18:30:49.128256 [5813 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/MOO.list' with group '🌏 国内媒体'.
+2025/05/14 Wed 18:30:49.136674 [5813 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/Tencent Video.list' with group '🌏 国内媒体'.
+2025/05/14 Wed 18:30:49.144014 [5813 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/Youku.list' with group '🌏 国内媒体'.
+2025/05/14 Wed 18:30:49.153997 [5813 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Extra/Telegram/Telegram.list' with group '📲 电报信息'.
+2025/05/14 Wed 18:30:49.163255 [5813 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Global.list' with group '🔰 节点选择'.
+2025/05/14 Wed 18:30:49.170813 [5813 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Extra/Apple/Apple.list' with group '🍎 苹果服务'.
+2025/05/14 Wed 18:30:49.185294 [5813 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/China.list' with group '🎯 全球直连'.
+2025/05/14 Wed 18:30:49.192411 [5813 10739128][INFO] Updating ruleset url 'rules/NobyDa/Surge/Download.list' with group '🎯 全球直连'.
+2025/05/14 Wed 18:30:49.199135 [5813 10739128][INFO] Adding rule 'GEOIP,CN,🎯 全球直连'.
+2025/05/14 Wed 18:30:49.199183 [5813 10739128][INFO] Adding rule 'FINAL,🐟 漏网之鱼'.
+2025/05/14 Wed 18:30:49.199229 [5813 10739128][INFO] Reading generator configuration...
+2025/05/14 Wed 18:30:49.204964 [5813 10739128][INFO] Read generator configuration completed.
+
+2025/05/14 Wed 18:30:49.204977 [5813 10739128][INFO] Generating all artifacts...
+2025/05/14 Wed 18:30:49.204987 [5813 10739128][INFO] Generating artifact 'test'...
+2025/05/14 Wed 18:30:49.205045 [5813 10739128][VERB] Imported 0 item(s).
+2025/05/14 Wed 18:30:49.210128 [5813 10739128][INFO] Fetching node data from url '../../temp/clash.yaml'.
+2025/05/14 Wed 18:30:49.221461 [5813 10739128][VERB] Received Link.
+2025/05/14 Wed 18:30:49.221486 [5813 10739128][VERB] Parsing configuration file data...
+2025/05/14 Wed 18:30:49.247532 [5813 10739128][VERB] Node  SSProvider - 🇭🇰 香港S01  has been added.
+2025/05/14 Wed 18:30:49.247559 [5813 10739128][VERB] Node  SSProvider - 🇯🇵 日本S01 | x0.8  has been added.
+2025/05/14 Wed 18:30:49.247578 [5813 10739128][VERB] Node  SSProvider - 🇭🇰 香港S02 | IEPL  has been added.
+2025/05/14 Wed 18:30:49.247592 [5813 10739128][VERB] Node  SSProvider - 🇯🇵 日本S02 | x0.8  has been added.
+2025/05/14 Wed 18:30:49.247605 [5813 10739128][VERB] Node  SSProvider - 🇭🇰 香港S03 | IEPL  has been added.
+2025/05/14 Wed 18:30:49.247618 [5813 10739128][VERB] Node  SSProvider - 🇯🇵 日本S03 | x0.8  has been added.
+2025/05/14 Wed 18:30:49.247631 [5813 10739128][VERB] Node  SSProvider - 🇭🇰 香港S04 | IEPL  has been added.
+2025/05/14 Wed 18:30:49.247644 [5813 10739128][VERB] Node  SSProvider - 🇯🇵 日本S04 | x0.8  has been added.
+2025/05/14 Wed 18:30:49.247657 [5813 10739128][VERB] Node  SSProvider - 🇭🇰 香港S05 | IEPL  has been added.
+2025/05/14 Wed 18:30:49.247671 [5813 10739128][VERB] Node  V2RayProvider - 🇯🇵 日本S05 | 下载专用 | x0.01  has been added.
+2025/05/14 Wed 18:30:49.247684 [5813 10739128][VERB] Node  SSProvider - 🇭🇰 香港S06 | x0.8  has been added.
+2025/05/14 Wed 18:30:49.247697 [5813 10739128][VERB] Node  V2RayProvider - 🇯🇵 日本S06 | 下载专用 | x0.01  has been added.
+2025/05/14 Wed 18:30:49.247710 [5813 10739128][VERB] Node  SSProvider - 🇭🇰 香港S07 | x0.8  has been added.
+2025/05/14 Wed 18:30:49.247723 [5813 10739128][VERB] Node  SSProvider - 🇯🇵 日本S07 | x0.8  has been added.
+2025/05/14 Wed 18:30:49.247736 [5813 10739128][VERB] Node  SSProvider - 🇭🇰 香港S08 | x0.8  has been added.
+2025/05/14 Wed 18:30:49.247749 [5813 10739128][VERB] Node  SSProvider - 🇯🇵 日本S08 | x0.8  has been added.
+2025/05/14 Wed 18:30:49.247762 [5813 10739128][VERB] Node  V2RayProvider - 🇭🇰 香港S09 | IEPL  has been added.
+2025/05/14 Wed 18:30:49.247775 [5813 10739128][VERB] Node  SSProvider - 🇯🇵 日本S09 | x0.8  has been added.
+2025/05/14 Wed 18:30:49.247788 [5813 10739128][VERB] Node  V2RayProvider - 🇭🇰 香港S10 | IEPL  has been added.
+2025/05/14 Wed 18:30:49.247801 [5813 10739128][VERB] Node  SSProvider - 🇯🇵 日本S10 | x0.8  has been added.
+2025/05/14 Wed 18:30:49.247813 [5813 10739128][VERB] Node  V2RayProvider - 🇭🇰 香港S11 | IEPL  has been added.
+2025/05/14 Wed 18:30:49.247826 [5813 10739128][VERB] Node  SSProvider - 🇯🇵 日本S11 | x0.8  has been added.
+2025/05/14 Wed 18:30:49.247840 [5813 10739128][VERB] Node  SSProvider - 🇯🇵 日本S12 | IEPL | 测试  has been added.
+2025/05/14 Wed 18:30:49.247853 [5813 10739128][VERB] Node  SSProvider - 🇸🇬 新加坡S01  has been added.
+2025/05/14 Wed 18:30:49.247866 [5813 10739128][VERB] Node  SSProvider - 🇸🇬 新加坡S02  has been added.
+2025/05/14 Wed 18:30:49.247880 [5813 10739128][VERB] Node  SSProvider - 🇸🇬 新加坡S03 | IEPL | x2  has been added.
+2025/05/14 Wed 18:30:49.247893 [5813 10739128][VERB] Node  SSProvider - 🇨🇳 台湾S01 | IEPL | x2  has been added.
+2025/05/14 Wed 18:30:49.247905 [5813 10739128][VERB] Node  SSProvider - 🇺🇲 美国S01  has been added.
+2025/05/14 Wed 18:30:49.247918 [5813 10739128][VERB] Node  SSProvider - 🇺🇲 美国S02  has been added.
+2025/05/14 Wed 18:30:49.247931 [5813 10739128][VERB] Node  SSProvider - 🇬🇧 英国S01  has been added.
+2025/05/14 Wed 18:30:49.247944 [5813 10739128][VERB] Node  SSProvider - 🇦🇷 阿根廷S01  has been added.
+2025/05/14 Wed 18:30:49.247957 [5813 10739128][VERB] Node  SSProvider - 🇷🇺 俄罗斯S01  has been added.
+2025/05/14 Wed 18:30:49.247970 [5813 10739128][VERB] Node  SSProvider - 🇹🇷 土耳其S01  has been added.
+2025/05/14 Wed 18:30:49.247983 [5813 10739128][VERB] Node  SSProvider - 🇰🇷 韩国S01  has been added.
+2025/05/14 Wed 18:30:49.247996 [5813 10739128][VERB] Node  SSProvider - 🇮🇳 印度S01  has been added.
+2025/05/14 Wed 18:30:49.248009 [5813 10739128][VERB] Node  SSProvider - 🇩🇪 德国S01  has been added.
+2025/05/14 Wed 18:30:49.248022 [5813 10739128][VERB] Node  SSProvider - 🇨🇦 加拿大S01  has been added.
+2025/05/14 Wed 18:30:49.248036 [5813 10739128][VERB] Node  SSProvider - 🇦🇺 澳大利亚S01  has been added.
+2025/05/14 Wed 18:30:49.248050 [5813 10739128][VERB] Node  SSProvider - 🇫🇷 法国S01  has been added.
+2025/05/14 Wed 18:30:49.248064 [5813 10739128][VERB] Node  SSProvider - 🇺🇦 乌克兰S01  has been added.
+2025/05/14 Wed 18:30:49.248077 [5813 10739128][VERB] Node  V2RayProvider - 🇯🇵 免费-日本1-Ver.6  has been added.
+2025/05/14 Wed 18:30:49.248090 [5813 10739128][VERB] Node  V2RayProvider - 🇯🇵 免费-日本2-Ver.7  has been added.
+2025/05/14 Wed 18:30:49.248104 [5813 10739128][VERB] Node  V2RayProvider - 🇯🇵 免费-日本3-Ver.6  has been added.
+2025/05/14 Wed 18:30:49.248117 [5813 10739128][VERB] Node  V2RayProvider - 🇯🇵 免费-日本4-Ver.7  has been added.
+2025/05/14 Wed 18:30:49.248130 [5813 10739128][VERB] Node  V2RayProvider - 🇯🇵 免费-日本5-Ver.8  has been added.
+2025/05/14 Wed 18:30:49.248144 [5813 10739128][VERB] Node  V2RayProvider - 🇯🇵 免费-日本6-Ver.7  has been added.
+2025/05/14 Wed 18:30:49.248164 [5813 10739128][VERB] Node  V2RayProvider - 🇯🇵 免费-日本7-Ver.1  has been added.
+2025/05/14 Wed 18:30:49.248174 [5813 10739128][VERB] Filter done.
+2025/05/14 Wed 18:30:49.248711 [5813 10739128][INFO] Generate target: Clash
+2025/05/14 Wed 18:30:49.279351 [5813 10739128][WARN] Failed to fetch ruleset or ruleset is empty: 'rules/DivineEngine/Surge/Ruleset/Guard/Hijacking.list'!
+2025/05/14 Wed 18:30:49.280262 [5813 10739128][WARN] Failed to fetch ruleset or ruleset is empty: 'rules/DivineEngine/Surge/Ruleset/Extra/Telegram/Telegram.list'!
+2025/05/14 Wed 18:30:49.288052 [5813 10739128][INFO] Generate completed.
+2025/05/14 Wed 18:30:49.300264 [5813 10739128][INFO] Artifact 'test' generate SUCCESS!
+
+2025/05/14 Wed 18:30:49.300280 [5813 10739128][INFO] Generating artifact 'test_profile'...
+2025/05/14 Wed 18:30:49.314895 [5813 10739128][INFO] Trying to load profile 'profiles/example_profile.ini'.
+2025/05/14 Wed 18:30:49.314921 [5813 10739128][INFO] Trying to parse profile 'profiles/example_profile.ini'.
+2025/05/14 Wed 18:30:49.315001 [5813 10739128][VERB] Imported 0 item(s).
+2025/05/14 Wed 18:30:49.315027 [5813 10739128][INFO] Fetching node data from url 'ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpwYXNzd29yZA@www.example.com:1080#Example'.
+2025/05/14 Wed 18:30:49.315995 [5813 10739128][VERB] Received Link.
+2025/05/14 Wed 18:30:49.317692 [5813 10739128][INFO] Generate target: Clash
+2025/05/14 Wed 18:30:49.331514 [5813 10739128][WARN] Failed to fetch ruleset or ruleset is empty: 'rules/DivineEngine/Surge/Ruleset/Guard/Hijacking.list'!
+2025/05/14 Wed 18:30:49.332402 [5813 10739128][WARN] Failed to fetch ruleset or ruleset is empty: 'rules/DivineEngine/Surge/Ruleset/Extra/Telegram/Telegram.list'!
+2025/05/14 Wed 18:30:49.334081 [5813 10739128][INFO] Generate completed.
+2025/05/14 Wed 18:30:49.344932 [5813 10739128][INFO] Artifact 'test_profile' generate SUCCESS!
+
+2025/05/14 Wed 18:30:49.344947 [5813 10739128][INFO] All artifact generated. Exiting...
+2025/08/13 Wed 15:42:15.662562 [3535160 10739128][INFO] SubConverter v0.7.2 starting up..
+]0;SubConverter v0.7.22025/08/13 Wed 15:42:15.670383 [3535160 10739128][INFO] Reading preference settings...
+2025/08/13 Wed 15:42:15.693727 [3535160 10739128][INFO] Updating ruleset url 'rules/LocalAreaNetwork.list' with group '🎯 全球直连'.
+2025/08/13 Wed 15:42:15.695046 [3535160 10739128][INFO] Updating ruleset url 'rules/MSServices.list' with group 'Ⓜ️ 微软服务'.
+2025/08/13 Wed 15:42:15.696450 [3535160 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Unbreak.list' with group '🎯 全球直连'.
+2025/08/13 Wed 15:42:15.697754 [3535160 10739128][INFO] Updating ruleset url 'rules/NobyDa/Surge/AdRule.list' with group '🛑 全球拦截'.
+2025/08/13 Wed 15:42:15.699155 [3535160 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Guard/Hijacking.list' with group '🛑 全球拦截'.
+2025/08/13 Wed 15:42:15.701118 [3535160 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/StreamingMedia/Video/Netflix.list' with group '🎥 NETFLIX'.
+2025/08/13 Wed 15:42:15.702565 [3535160 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/StreamingMedia/Streaming.list' with group '🌍 国外媒体'.
+2025/08/13 Wed 15:42:15.703764 [3535160 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/Bilibili.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 15:42:15.705168 [3535160 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/iQiyi.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 15:42:15.706373 [3535160 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/Letv.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 15:42:15.707576 [3535160 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/MOO.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 15:42:15.708782 [3535160 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/Tencent Video.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 15:42:15.709986 [3535160 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/Youku.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 15:42:15.711189 [3535160 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Extra/Telegram/Telegram.list' with group '📲 电报信息'.
+2025/08/13 Wed 15:42:15.712307 [3535160 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Global.list' with group '🔰 节点选择'.
+2025/08/13 Wed 15:42:15.713599 [3535160 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Extra/Apple/Apple.list' with group '🍎 苹果服务'.
+2025/08/13 Wed 15:42:15.714797 [3535160 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/China.list' with group '🎯 全球直连'.
+2025/08/13 Wed 15:42:15.716003 [3535160 10739128][INFO] Updating ruleset url 'rules/NobyDa/Surge/Download.list' with group '🎯 全球直连'.
+2025/08/13 Wed 15:42:15.717200 [3535160 10739128][INFO] Adding rule 'GEOIP,CN,🎯 全球直连'.
+2025/08/13 Wed 15:42:15.717234 [3535160 10739128][INFO] Adding rule 'FINAL,🐟 漏网之鱼'.
+2025/08/13 Wed 15:42:15.717301 [3535160 10739128][INFO] Reading generator configuration...
+2025/08/13 Wed 15:42:15.718425 [3535160 10739128][INFO] Read generator configuration completed.
+
+2025/08/13 Wed 15:42:15.718436 [3535160 10739128][INFO] Generating all artifacts...
+2025/08/13 Wed 15:42:15.718446 [3535160 10739128][INFO] Generating artifact 'test'...
+2025/08/13 Wed 15:42:15.718496 [3535160 10739128][VERB] Imported 0 item(s).
+2025/08/13 Wed 15:42:15.721586 [3535160 10739128][INFO] Fetching node data from url '../../temp/clash.yaml'.
+2025/08/13 Wed 15:42:15.727528 [3535160 10739128][VERB] Received Link.
+2025/08/13 Wed 15:42:15.727552 [3535160 10739128][VERB] Parsing configuration file data...
+2025/08/13 Wed 15:42:15.733110 [3535160 10739128][VERB] Node  V2RayProvider - 剩余流量：54.78 GB  has been ignored and will not be added.
+2025/08/13 Wed 15:42:15.733138 [3535160 10739128][VERB] Node  V2RayProvider - 距离下次重置剩余：10 天  has been added.
+2025/08/13 Wed 15:42:15.733152 [3535160 10739128][VERB] Node  V2RayProvider - 套餐到期：2026-01-23  has been ignored and will not be added.
+2025/08/13 Wed 15:42:15.733172 [3535160 10739128][VERB] Node  V2RayProvider - A香港IEPL🇭🇰解NF  has been added.
+2025/08/13 Wed 15:42:15.733185 [3535160 10739128][VERB] Node  V2RayProvider - B香港IEPL🇭🇰解NF  has been added.
+2025/08/13 Wed 15:42:15.733199 [3535160 10739128][VERB] Node  V2RayProvider - C香港IEPL🇭🇰解NF  has been added.
+2025/08/13 Wed 15:42:15.733212 [3535160 10739128][VERB] Node  V2RayProvider - D香港IEPL🇭🇰解NF  has been added.
+2025/08/13 Wed 15:42:15.733225 [3535160 10739128][VERB] Node  V2RayProvider - A香港HKT🇭🇰解NF  has been added.
+2025/08/13 Wed 15:42:15.733238 [3535160 10739128][VERB] Node  V2RayProvider - B香港HKT🇭🇰解NF  has been added.
+2025/08/13 Wed 15:42:15.733252 [3535160 10739128][VERB] Node  V2RayProvider - C香港HKT🇭🇰解NF  has been added.
+2025/08/13 Wed 15:42:15.733287 [3535160 10739128][VERB] Node  V2RayProvider - D香港HKT🇭🇰解NF  has been added.
+2025/08/13 Wed 15:42:15.733301 [3535160 10739128][VERB] Node  V2RayProvider - E香港HKT🇭🇰解NF  has been added.
+2025/08/13 Wed 15:42:15.733315 [3535160 10739128][VERB] Node  V2RayProvider - A台湾tw解NF/GPT  has been added.
+2025/08/13 Wed 15:42:15.733328 [3535160 10739128][VERB] Node  V2RayProvider - B台湾tw解NF/GPT  has been added.
+2025/08/13 Wed 15:42:15.733342 [3535160 10739128][VERB] Node  V2RayProvider - C台湾tw解NF/GPT  has been added.
+2025/08/13 Wed 15:42:15.733356 [3535160 10739128][VERB] Node  V2RayProvider - ➊台湾tw专线全解  has been added.
+2025/08/13 Wed 15:42:15.733369 [3535160 10739128][VERB] Node  V2RayProvider - ➋台湾tw专线全解  has been added.
+2025/08/13 Wed 15:42:15.733383 [3535160 10739128][VERB] Node  V2RayProvider - ➌台湾tw专线全解  has been added.
+2025/08/13 Wed 15:42:15.733397 [3535160 10739128][VERB] Node  V2RayProvider - A香港BGP🇭🇰解NF  has been added.
+2025/08/13 Wed 15:42:15.733410 [3535160 10739128][VERB] Node  V2RayProvider - B香港BGP🇭🇰解NF  has been added.
+2025/08/13 Wed 15:42:15.733423 [3535160 10739128][VERB] Node  V2RayProvider - C香港BGP🇭🇰解NF  has been added.
+2025/08/13 Wed 15:42:15.733436 [3535160 10739128][VERB] Node  V2RayProvider - D香港BGP🇭🇰解NF  has been added.
+2025/08/13 Wed 15:42:15.733450 [3535160 10739128][VERB] Node  V2RayProvider - ➊美国🇺🇸专线全解  has been added.
+2025/08/13 Wed 15:42:15.733463 [3535160 10739128][VERB] Node  V2RayProvider - ➋美国🇺🇸专线全解  has been added.
+2025/08/13 Wed 15:42:15.733477 [3535160 10739128][VERB] Node  V2RayProvider - A美国5G🇺🇸解GPT  has been added.
+2025/08/13 Wed 15:42:15.733490 [3535160 10739128][VERB] Node  V2RayProvider - B美国5G🇺🇸解GPT  has been added.
+2025/08/13 Wed 15:42:15.733503 [3535160 10739128][VERB] Node  V2RayProvider - C美国5G🇺🇸解NF  has been added.
+2025/08/13 Wed 15:42:15.733517 [3535160 10739128][VERB] Node  V2RayProvider - D美国5G🇺🇸解NF  has been added.
+2025/08/13 Wed 15:42:15.733530 [3535160 10739128][VERB] Node  V2RayProvider - A新加坡🇸🇬解NF/GPT  has been added.
+2025/08/13 Wed 15:42:15.733544 [3535160 10739128][VERB] Node  V2RayProvider - B新加坡🇸🇬解NF/GPT  has been added.
+2025/08/13 Wed 15:42:15.733558 [3535160 10739128][VERB] Node  V2RayProvider - C新加坡🇸🇬解NF/GPT  has been added.
+2025/08/13 Wed 15:42:15.733572 [3535160 10739128][VERB] Node  V2RayProvider - ➊新加坡🇸🇬专线全解  has been added.
+2025/08/13 Wed 15:42:15.733585 [3535160 10739128][VERB] Node  V2RayProvider - ➋新加坡🇸🇬专线全解  has been added.
+2025/08/13 Wed 15:42:15.733599 [3535160 10739128][VERB] Node  V2RayProvider - ➌新加坡🇸🇬专线全解  has been added.
+2025/08/13 Wed 15:42:15.733613 [3535160 10739128][VERB] Node  V2RayProvider - A日本🇯🇵解NF/GPT  has been added.
+2025/08/13 Wed 15:42:15.733626 [3535160 10739128][VERB] Node  V2RayProvider - B日本🇯🇵解NF/GPT  has been added.
+2025/08/13 Wed 15:42:15.733640 [3535160 10739128][VERB] Node  V2RayProvider - C日本🇯🇵解NF/GPT  has been added.
+2025/08/13 Wed 15:42:15.733653 [3535160 10739128][VERB] Node  V2RayProvider - A日本🇯🇵专线/解NF  has been added.
+2025/08/13 Wed 15:42:15.733667 [3535160 10739128][VERB] Node  V2RayProvider - B日本🇯🇵专线/解NF  has been added.
+2025/08/13 Wed 15:42:15.733681 [3535160 10739128][VERB] Node  V2RayProvider - C日本🇯🇵专线/解NF  has been added.
+2025/08/13 Wed 15:42:15.733694 [3535160 10739128][VERB] Node  V2RayProvider - 🏡家：https://www.tszjs.com（必加https）  has been added.
+2025/08/13 Wed 15:42:15.733704 [3535160 10739128][VERB] Filter done.
+2025/08/13 Wed 15:42:15.734098 [3535160 10739128][INFO] Generate target: Clash
+2025/08/13 Wed 15:42:15.752670 [3535160 10739128][WARN] Failed to fetch ruleset or ruleset is empty: 'rules/DivineEngine/Surge/Ruleset/Guard/Hijacking.list'!
+2025/08/13 Wed 15:42:15.753692 [3535160 10739128][WARN] Failed to fetch ruleset or ruleset is empty: 'rules/DivineEngine/Surge/Ruleset/Extra/Telegram/Telegram.list'!
+2025/08/13 Wed 15:42:15.761782 [3535160 10739128][INFO] Generate completed.
+2025/08/13 Wed 15:42:15.768519 [3535160 10739128][INFO] User Info for artifact 'test': Stream Used: 1.00  B Stream Total: N/A Expiry Time: N/A
+2025/08/13 Wed 15:42:15.768534 [3535160 10739128][INFO] Artifact 'test' generate SUCCESS!
+
+2025/08/13 Wed 15:42:15.768544 [3535160 10739128][INFO] Generating artifact 'test_profile'...
+2025/08/13 Wed 15:42:15.769614 [3535160 10739128][INFO] Trying to load profile 'profiles/example_profile.ini'.
+2025/08/13 Wed 15:42:15.769633 [3535160 10739128][INFO] Trying to parse profile 'profiles/example_profile.ini'.
+2025/08/13 Wed 15:42:15.769701 [3535160 10739128][VERB] Imported 0 item(s).
+2025/08/13 Wed 15:42:15.769725 [3535160 10739128][INFO] Fetching node data from url 'ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpwYXNzd29yZA@www.example.com:1080#Example'.
+2025/08/13 Wed 15:42:15.770668 [3535160 10739128][VERB] Received Link.
+2025/08/13 Wed 15:42:15.771656 [3535160 10739128][INFO] Generate target: Clash
+2025/08/13 Wed 15:42:15.783503 [3535160 10739128][WARN] Failed to fetch ruleset or ruleset is empty: 'rules/DivineEngine/Surge/Ruleset/Guard/Hijacking.list'!
+2025/08/13 Wed 15:42:15.784416 [3535160 10739128][WARN] Failed to fetch ruleset or ruleset is empty: 'rules/DivineEngine/Surge/Ruleset/Extra/Telegram/Telegram.list'!
+2025/08/13 Wed 15:42:15.786125 [3535160 10739128][INFO] Generate completed.
+2025/08/13 Wed 15:42:15.791917 [3535160 10739128][INFO] Artifact 'test_profile' generate SUCCESS!
+
+2025/08/13 Wed 15:42:15.791932 [3535160 10739128][INFO] All artifact generated. Exiting...
+2025/08/13 Wed 15:43:09.095013 [3535960 10739128][INFO] SubConverter v0.7.2 starting up..
+]0;SubConverter v0.7.22025/08/13 Wed 15:43:09.098248 [3535960 10739128][INFO] Reading preference settings...
+2025/08/13 Wed 15:43:09.122331 [3535960 10739128][INFO] Updating ruleset url 'rules/LocalAreaNetwork.list' with group '🎯 全球直连'.
+2025/08/13 Wed 15:43:09.124429 [3535960 10739128][INFO] Updating ruleset url 'rules/MSServices.list' with group 'Ⓜ️ 微软服务'.
+2025/08/13 Wed 15:43:09.125826 [3535960 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Unbreak.list' with group '🎯 全球直连'.
+2025/08/13 Wed 15:43:09.129657 [3535960 10739128][INFO] Updating ruleset url 'rules/NobyDa/Surge/AdRule.list' with group '🛑 全球拦截'.
+2025/08/13 Wed 15:43:09.132556 [3535960 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Guard/Hijacking.list' with group '🛑 全球拦截'.
+2025/08/13 Wed 15:43:09.133498 [3535960 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/StreamingMedia/Video/Netflix.list' with group '🎥 NETFLIX'.
+2025/08/13 Wed 15:43:09.136565 [3535960 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/StreamingMedia/Streaming.list' with group '🌍 国外媒体'.
+2025/08/13 Wed 15:43:09.137767 [3535960 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/Bilibili.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 15:43:09.142616 [3535960 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/iQiyi.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 15:43:09.143714 [3535960 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/Letv.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 15:43:09.144816 [3535960 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/MOO.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 15:43:09.146025 [3535960 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/Tencent Video.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 15:43:09.147150 [3535960 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/Youku.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 15:43:09.148232 [3535960 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Extra/Telegram/Telegram.list' with group '📲 电报信息'.
+2025/08/13 Wed 15:43:09.149053 [3535960 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Global.list' with group '🔰 节点选择'.
+2025/08/13 Wed 15:43:09.150345 [3535960 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Extra/Apple/Apple.list' with group '🍎 苹果服务'.
+2025/08/13 Wed 15:43:09.152552 [3535960 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/China.list' with group '🎯 全球直连'.
+2025/08/13 Wed 15:43:09.153755 [3535960 10739128][INFO] Updating ruleset url 'rules/NobyDa/Surge/Download.list' with group '🎯 全球直连'.
+2025/08/13 Wed 15:43:09.154855 [3535960 10739128][INFO] Adding rule 'GEOIP,CN,🎯 全球直连'.
+2025/08/13 Wed 15:43:09.154888 [3535960 10739128][INFO] Adding rule 'FINAL,🐟 漏网之鱼'.
+2025/08/13 Wed 15:43:09.154938 [3535960 10739128][INFO] Reading generator configuration...
+2025/08/13 Wed 15:43:09.155990 [3535960 10739128][INFO] Read generator configuration completed.
+
+2025/08/13 Wed 15:43:09.156002 [3535960 10739128][INFO] Generating all artifacts...
+2025/08/13 Wed 15:43:09.156012 [3535960 10739128][INFO] Generating artifact 'test'...
+2025/08/13 Wed 15:43:09.156065 [3535960 10739128][VERB] Imported 0 item(s).
+2025/08/13 Wed 15:43:09.159093 [3535960 10739128][INFO] Fetching node data from url '../../temp/clash.yaml'.
+2025/08/13 Wed 15:43:09.165205 [3535960 10739128][VERB] Received Link.
+2025/08/13 Wed 15:43:09.165231 [3535960 10739128][VERB] Parsing configuration file data...
+2025/08/13 Wed 15:43:09.170929 [3535960 10739128][VERB] Node  V2RayProvider - 剩余流量：54.78 GB  has been ignored and will not be added.
+2025/08/13 Wed 15:43:09.170959 [3535960 10739128][VERB] Node  V2RayProvider - 距离下次重置剩余：10 天  has been added.
+2025/08/13 Wed 15:43:09.170973 [3535960 10739128][VERB] Node  V2RayProvider - 套餐到期：2026-01-23  has been ignored and will not be added.
+2025/08/13 Wed 15:43:09.170993 [3535960 10739128][VERB] Node  V2RayProvider - A香港IEPL🇭🇰解NF  has been added.
+2025/08/13 Wed 15:43:09.171006 [3535960 10739128][VERB] Node  V2RayProvider - B香港IEPL🇭🇰解NF  has been added.
+2025/08/13 Wed 15:43:09.171020 [3535960 10739128][VERB] Node  V2RayProvider - C香港IEPL🇭🇰解NF  has been added.
+2025/08/13 Wed 15:43:09.171033 [3535960 10739128][VERB] Node  V2RayProvider - D香港IEPL🇭🇰解NF  has been added.
+2025/08/13 Wed 15:43:09.171047 [3535960 10739128][VERB] Node  V2RayProvider - A香港HKT🇭🇰解NF  has been added.
+2025/08/13 Wed 15:43:09.171060 [3535960 10739128][VERB] Node  V2RayProvider - B香港HKT🇭🇰解NF  has been added.
+2025/08/13 Wed 15:43:09.171073 [3535960 10739128][VERB] Node  V2RayProvider - C香港HKT🇭🇰解NF  has been added.
+2025/08/13 Wed 15:43:09.171086 [3535960 10739128][VERB] Node  V2RayProvider - D香港HKT🇭🇰解NF  has been added.
+2025/08/13 Wed 15:43:09.171100 [3535960 10739128][VERB] Node  V2RayProvider - E香港HKT🇭🇰解NF  has been added.
+2025/08/13 Wed 15:43:09.171113 [3535960 10739128][VERB] Node  V2RayProvider - A台湾tw解NF/GPT  has been added.
+2025/08/13 Wed 15:43:09.171127 [3535960 10739128][VERB] Node  V2RayProvider - B台湾tw解NF/GPT  has been added.
+2025/08/13 Wed 15:43:09.171140 [3535960 10739128][VERB] Node  V2RayProvider - C台湾tw解NF/GPT  has been added.
+2025/08/13 Wed 15:43:09.171154 [3535960 10739128][VERB] Node  V2RayProvider - ➊台湾tw专线全解  has been added.
+2025/08/13 Wed 15:43:09.171168 [3535960 10739128][VERB] Node  V2RayProvider - ➋台湾tw专线全解  has been added.
+2025/08/13 Wed 15:43:09.171182 [3535960 10739128][VERB] Node  V2RayProvider - ➌台湾tw专线全解  has been added.
+2025/08/13 Wed 15:43:09.171195 [3535960 10739128][VERB] Node  V2RayProvider - A香港BGP🇭🇰解NF  has been added.
+2025/08/13 Wed 15:43:09.171209 [3535960 10739128][VERB] Node  V2RayProvider - B香港BGP🇭🇰解NF  has been added.
+2025/08/13 Wed 15:43:09.171222 [3535960 10739128][VERB] Node  V2RayProvider - C香港BGP🇭🇰解NF  has been added.
+2025/08/13 Wed 15:43:09.171239 [3535960 10739128][VERB] Node  V2RayProvider - D香港BGP🇭🇰解NF  has been added.
+2025/08/13 Wed 15:43:09.171252 [3535960 10739128][VERB] Node  V2RayProvider - ➊美国🇺🇸专线全解  has been added.
+2025/08/13 Wed 15:43:09.171266 [3535960 10739128][VERB] Node  V2RayProvider - ➋美国🇺🇸专线全解  has been added.
+2025/08/13 Wed 15:43:09.171280 [3535960 10739128][VERB] Node  V2RayProvider - A美国5G🇺🇸解GPT  has been added.
+2025/08/13 Wed 15:43:09.171298 [3535960 10739128][VERB] Node  V2RayProvider - B美国5G🇺🇸解GPT  has been added.
+2025/08/13 Wed 15:43:09.171314 [3535960 10739128][VERB] Node  V2RayProvider - C美国5G🇺🇸解NF  has been added.
+2025/08/13 Wed 15:43:09.171327 [3535960 10739128][VERB] Node  V2RayProvider - D美国5G🇺🇸解NF  has been added.
+2025/08/13 Wed 15:43:09.171341 [3535960 10739128][VERB] Node  V2RayProvider - A新加坡🇸🇬解NF/GPT  has been added.
+2025/08/13 Wed 15:43:09.171354 [3535960 10739128][VERB] Node  V2RayProvider - B新加坡🇸🇬解NF/GPT  has been added.
+2025/08/13 Wed 15:43:09.171368 [3535960 10739128][VERB] Node  V2RayProvider - C新加坡🇸🇬解NF/GPT  has been added.
+2025/08/13 Wed 15:43:09.171382 [3535960 10739128][VERB] Node  V2RayProvider - ➊新加坡🇸🇬专线全解  has been added.
+2025/08/13 Wed 15:43:09.171396 [3535960 10739128][VERB] Node  V2RayProvider - ➋新加坡🇸🇬专线全解  has been added.
+2025/08/13 Wed 15:43:09.171409 [3535960 10739128][VERB] Node  V2RayProvider - ➌新加坡🇸🇬专线全解  has been added.
+2025/08/13 Wed 15:43:09.171423 [3535960 10739128][VERB] Node  V2RayProvider - A日本🇯🇵解NF/GPT  has been added.
+2025/08/13 Wed 15:43:09.171436 [3535960 10739128][VERB] Node  V2RayProvider - B日本🇯🇵解NF/GPT  has been added.
+2025/08/13 Wed 15:43:09.171450 [3535960 10739128][VERB] Node  V2RayProvider - C日本🇯🇵解NF/GPT  has been added.
+2025/08/13 Wed 15:43:09.171463 [3535960 10739128][VERB] Node  V2RayProvider - A日本🇯🇵专线/解NF  has been added.
+2025/08/13 Wed 15:43:09.171477 [3535960 10739128][VERB] Node  V2RayProvider - B日本🇯🇵专线/解NF  has been added.
+2025/08/13 Wed 15:43:09.171490 [3535960 10739128][VERB] Node  V2RayProvider - C日本🇯🇵专线/解NF  has been added.
+2025/08/13 Wed 15:43:09.171504 [3535960 10739128][VERB] Node  V2RayProvider - 🏡家：https://www.tszjs.com（必加https）  has been added.
+2025/08/13 Wed 15:43:09.171514 [3535960 10739128][VERB] Filter done.
+2025/08/13 Wed 15:43:09.171911 [3535960 10739128][INFO] Generate target: Clash
+2025/08/13 Wed 15:43:09.188355 [3535960 10739128][WARN] Failed to fetch ruleset or ruleset is empty: 'rules/DivineEngine/Surge/Ruleset/Guard/Hijacking.list'!
+2025/08/13 Wed 15:43:09.189281 [3535960 10739128][WARN] Failed to fetch ruleset or ruleset is empty: 'rules/DivineEngine/Surge/Ruleset/Extra/Telegram/Telegram.list'!
+2025/08/13 Wed 15:43:09.195340 [3535960 10739128][INFO] Generate completed.
+2025/08/13 Wed 15:43:09.201945 [3535960 10739128][INFO] User Info for artifact 'test': Stream Used: 1.00  B Stream Total: N/A Expiry Time: N/A
+2025/08/13 Wed 15:43:09.201960 [3535960 10739128][INFO] Artifact 'test' generate SUCCESS!
+
+2025/08/13 Wed 15:43:09.201970 [3535960 10739128][INFO] Generating artifact 'test_profile'...
+2025/08/13 Wed 15:43:09.204034 [3535960 10739128][INFO] Trying to load profile 'profiles/example_profile.ini'.
+2025/08/13 Wed 15:43:09.204055 [3535960 10739128][INFO] Trying to parse profile 'profiles/example_profile.ini'.
+2025/08/13 Wed 15:43:09.204127 [3535960 10739128][VERB] Imported 0 item(s).
+2025/08/13 Wed 15:43:09.204152 [3535960 10739128][INFO] Fetching node data from url 'ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpwYXNzd29yZA@www.example.com:1080#Example'.
+2025/08/13 Wed 15:43:09.205105 [3535960 10739128][VERB] Received Link.
+2025/08/13 Wed 15:43:09.205168 [3535960 10739128][INFO] Generate target: Clash
+2025/08/13 Wed 15:43:09.217103 [3535960 10739128][WARN] Failed to fetch ruleset or ruleset is empty: 'rules/DivineEngine/Surge/Ruleset/Guard/Hijacking.list'!
+2025/08/13 Wed 15:43:09.218031 [3535960 10739128][WARN] Failed to fetch ruleset or ruleset is empty: 'rules/DivineEngine/Surge/Ruleset/Extra/Telegram/Telegram.list'!
+2025/08/13 Wed 15:43:09.219722 [3535960 10739128][INFO] Generate completed.
+2025/08/13 Wed 15:43:09.225667 [3535960 10739128][INFO] Artifact 'test_profile' generate SUCCESS!
+
+2025/08/13 Wed 15:43:09.225683 [3535960 10739128][INFO] All artifact generated. Exiting...
+2025/08/13 Wed 15:44:37.925372 [3537259 10739128][INFO] SubConverter v0.7.2 starting up..
+]0;SubConverter v0.7.22025/08/13 Wed 15:44:37.928676 [3537259 10739128][INFO] Reading preference settings...
+2025/08/13 Wed 15:44:37.952096 [3537259 10739128][INFO] Updating ruleset url 'rules/LocalAreaNetwork.list' with group '🎯 全球直连'.
+2025/08/13 Wed 15:44:37.953488 [3537259 10739128][INFO] Updating ruleset url 'rules/MSServices.list' with group 'Ⓜ️ 微软服务'.
+2025/08/13 Wed 15:44:37.954785 [3537259 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Unbreak.list' with group '🎯 全球直连'.
+2025/08/13 Wed 15:44:37.955874 [3537259 10739128][INFO] Updating ruleset url 'rules/NobyDa/Surge/AdRule.list' with group '🛑 全球拦截'.
+2025/08/13 Wed 15:44:37.957177 [3537259 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Guard/Hijacking.list' with group '🛑 全球拦截'.
+2025/08/13 Wed 15:44:37.958062 [3537259 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/StreamingMedia/Video/Netflix.list' with group '🎥 NETFLIX'.
+2025/08/13 Wed 15:44:37.959284 [3537259 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/StreamingMedia/Streaming.list' with group '🌍 国外媒体'.
+2025/08/13 Wed 15:44:37.960487 [3537259 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/Bilibili.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 15:44:37.961695 [3537259 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/iQiyi.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 15:44:37.962799 [3537259 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/Letv.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 15:44:37.964014 [3537259 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/MOO.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 15:44:37.965215 [3537259 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/Tencent Video.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 15:44:37.966419 [3537259 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/Youku.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 15:44:37.967522 [3537259 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Extra/Telegram/Telegram.list' with group '📲 电报信息'.
+2025/08/13 Wed 15:44:37.967563 [3537259 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Global.list' with group '🔰 节点选择'.
+2025/08/13 Wed 15:44:37.968725 [3537259 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Extra/Apple/Apple.list' with group '🍎 苹果服务'.
+2025/08/13 Wed 15:44:37.969834 [3537259 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/China.list' with group '🎯 全球直连'.
+2025/08/13 Wed 15:44:37.971147 [3537259 10739128][INFO] Updating ruleset url 'rules/NobyDa/Surge/Download.list' with group '🎯 全球直连'.
+2025/08/13 Wed 15:44:37.972363 [3537259 10739128][INFO] Adding rule 'GEOIP,CN,🎯 全球直连'.
+2025/08/13 Wed 15:44:37.972398 [3537259 10739128][INFO] Adding rule 'FINAL,🐟 漏网之鱼'.
+2025/08/13 Wed 15:44:37.972449 [3537259 10739128][INFO] Reading generator configuration...
+2025/08/13 Wed 15:44:37.973699 [3537259 10739128][INFO] Read generator configuration completed.
+
+2025/08/13 Wed 15:44:37.973712 [3537259 10739128][INFO] Generating all artifacts...
+2025/08/13 Wed 15:44:37.973722 [3537259 10739128][INFO] Generating artifact 'test'...
+2025/08/13 Wed 15:44:37.973782 [3537259 10739128][VERB] Imported 0 item(s).
+2025/08/13 Wed 15:44:37.976884 [3537259 10739128][INFO] Fetching node data from url '../../temp/clash.yaml'.
+2025/08/13 Wed 15:44:37.982888 [3537259 10739128][VERB] Received Link.
+2025/08/13 Wed 15:44:37.982920 [3537259 10739128][VERB] Parsing configuration file data...
+2025/08/13 Wed 15:44:37.988540 [3537259 10739128][VERB] Node  V2RayProvider - 剩余流量：54.78 GB  has been ignored and will not be added.
+2025/08/13 Wed 15:44:37.988571 [3537259 10739128][VERB] Node  V2RayProvider - 距离下次重置剩余：10 天  has been added.
+2025/08/13 Wed 15:44:37.988586 [3537259 10739128][VERB] Node  V2RayProvider - 套餐到期：2026-01-23  has been ignored and will not be added.
+2025/08/13 Wed 15:44:37.988606 [3537259 10739128][VERB] Node  V2RayProvider - A香港IEPL🇭🇰解NF  has been added.
+2025/08/13 Wed 15:44:37.988620 [3537259 10739128][VERB] Node  V2RayProvider - B香港IEPL🇭🇰解NF  has been added.
+2025/08/13 Wed 15:44:37.988633 [3537259 10739128][VERB] Node  V2RayProvider - C香港IEPL🇭🇰解NF  has been added.
+2025/08/13 Wed 15:44:37.988646 [3537259 10739128][VERB] Node  V2RayProvider - D香港IEPL🇭🇰解NF  has been added.
+2025/08/13 Wed 15:44:37.988660 [3537259 10739128][VERB] Node  V2RayProvider - A香港HKT🇭🇰解NF  has been added.
+2025/08/13 Wed 15:44:37.988673 [3537259 10739128][VERB] Node  V2RayProvider - B香港HKT🇭🇰解NF  has been added.
+2025/08/13 Wed 15:44:37.988686 [3537259 10739128][VERB] Node  V2RayProvider - C香港HKT🇭🇰解NF  has been added.
+2025/08/13 Wed 15:44:37.988699 [3537259 10739128][VERB] Node  V2RayProvider - D香港HKT🇭🇰解NF  has been added.
+2025/08/13 Wed 15:44:37.988713 [3537259 10739128][VERB] Node  V2RayProvider - E香港HKT🇭🇰解NF  has been added.
+2025/08/13 Wed 15:44:37.988726 [3537259 10739128][VERB] Node  V2RayProvider - A台湾tw解NF/GPT  has been added.
+2025/08/13 Wed 15:44:37.988740 [3537259 10739128][VERB] Node  V2RayProvider - B台湾tw解NF/GPT  has been added.
+2025/08/13 Wed 15:44:37.988753 [3537259 10739128][VERB] Node  V2RayProvider - C台湾tw解NF/GPT  has been added.
+2025/08/13 Wed 15:44:37.988767 [3537259 10739128][VERB] Node  V2RayProvider - ➊台湾tw专线全解  has been added.
+2025/08/13 Wed 15:44:37.988781 [3537259 10739128][VERB] Node  V2RayProvider - ➋台湾tw专线全解  has been added.
+2025/08/13 Wed 15:44:37.988794 [3537259 10739128][VERB] Node  V2RayProvider - ➌台湾tw专线全解  has been added.
+2025/08/13 Wed 15:44:37.988808 [3537259 10739128][VERB] Node  V2RayProvider - A香港BGP🇭🇰解NF  has been added.
+2025/08/13 Wed 15:44:37.988821 [3537259 10739128][VERB] Node  V2RayProvider - B香港BGP🇭🇰解NF  has been added.
+2025/08/13 Wed 15:44:37.988835 [3537259 10739128][VERB] Node  V2RayProvider - C香港BGP🇭🇰解NF  has been added.
+2025/08/13 Wed 15:44:37.988848 [3537259 10739128][VERB] Node  V2RayProvider - D香港BGP🇭🇰解NF  has been added.
+2025/08/13 Wed 15:44:37.988861 [3537259 10739128][VERB] Node  V2RayProvider - ➊美国🇺🇸专线全解  has been added.
+2025/08/13 Wed 15:44:37.988875 [3537259 10739128][VERB] Node  V2RayProvider - ➋美国🇺🇸专线全解  has been added.
+2025/08/13 Wed 15:44:37.988888 [3537259 10739128][VERB] Node  V2RayProvider - A美国5G🇺🇸解GPT  has been added.
+2025/08/13 Wed 15:44:37.988902 [3537259 10739128][VERB] Node  V2RayProvider - B美国5G🇺🇸解GPT  has been added.
+2025/08/13 Wed 15:44:37.988915 [3537259 10739128][VERB] Node  V2RayProvider - C美国5G🇺🇸解NF  has been added.
+2025/08/13 Wed 15:44:37.988928 [3537259 10739128][VERB] Node  V2RayProvider - D美国5G🇺🇸解NF  has been added.
+2025/08/13 Wed 15:44:37.988942 [3537259 10739128][VERB] Node  V2RayProvider - A新加坡🇸🇬解NF/GPT  has been added.
+2025/08/13 Wed 15:44:37.988955 [3537259 10739128][VERB] Node  V2RayProvider - B新加坡🇸🇬解NF/GPT  has been added.
+2025/08/13 Wed 15:44:37.988969 [3537259 10739128][VERB] Node  V2RayProvider - C新加坡🇸🇬解NF/GPT  has been added.
+2025/08/13 Wed 15:44:37.988987 [3537259 10739128][VERB] Node  V2RayProvider - ➊新加坡🇸🇬专线全解  has been added.
+2025/08/13 Wed 15:44:37.989001 [3537259 10739128][VERB] Node  V2RayProvider - ➋新加坡🇸🇬专线全解  has been added.
+2025/08/13 Wed 15:44:37.989015 [3537259 10739128][VERB] Node  V2RayProvider - ➌新加坡🇸🇬专线全解  has been added.
+2025/08/13 Wed 15:44:37.989028 [3537259 10739128][VERB] Node  V2RayProvider - A日本🇯🇵解NF/GPT  has been added.
+2025/08/13 Wed 15:44:37.989053 [3537259 10739128][VERB] Node  V2RayProvider - B日本🇯🇵解NF/GPT  has been added.
+2025/08/13 Wed 15:44:37.989066 [3537259 10739128][VERB] Node  V2RayProvider - C日本🇯🇵解NF/GPT  has been added.
+2025/08/13 Wed 15:44:37.989080 [3537259 10739128][VERB] Node  V2RayProvider - A日本🇯🇵专线/解NF  has been added.
+2025/08/13 Wed 15:44:37.989094 [3537259 10739128][VERB] Node  V2RayProvider - B日本🇯🇵专线/解NF  has been added.
+2025/08/13 Wed 15:44:37.989107 [3537259 10739128][VERB] Node  V2RayProvider - C日本🇯🇵专线/解NF  has been added.
+2025/08/13 Wed 15:44:37.989121 [3537259 10739128][VERB] Node  V2RayProvider - 🏡家：https://www.tszjs.com（必加https）  has been added.
+2025/08/13 Wed 15:44:37.989131 [3537259 10739128][VERB] Filter done.
+2025/08/13 Wed 15:44:37.989543 [3537259 10739128][INFO] Generate target: Clash
+2025/08/13 Wed 15:44:38.005411 [3537259 10739128][WARN] Failed to fetch ruleset or ruleset is empty: 'rules/DivineEngine/Surge/Ruleset/Guard/Hijacking.list'!
+2025/08/13 Wed 15:44:38.006367 [3537259 10739128][WARN] Failed to fetch ruleset or ruleset is empty: 'rules/DivineEngine/Surge/Ruleset/Extra/Telegram/Telegram.list'!
+2025/08/13 Wed 15:44:38.012431 [3537259 10739128][INFO] Generate completed.
+2025/08/13 Wed 15:44:38.018707 [3537259 10739128][INFO] User Info for artifact 'test': Stream Used: 1.00  B Stream Total: N/A Expiry Time: N/A
+2025/08/13 Wed 15:44:38.018722 [3537259 10739128][INFO] Artifact 'test' generate SUCCESS!
+
+2025/08/13 Wed 15:44:38.018734 [3537259 10739128][INFO] Generating artifact 'test_profile'...
+2025/08/13 Wed 15:44:38.019786 [3537259 10739128][INFO] Trying to load profile 'profiles/example_profile.ini'.
+2025/08/13 Wed 15:44:38.019807 [3537259 10739128][INFO] Trying to parse profile 'profiles/example_profile.ini'.
+2025/08/13 Wed 15:44:38.019884 [3537259 10739128][VERB] Imported 0 item(s).
+2025/08/13 Wed 15:44:38.019915 [3537259 10739128][INFO] Fetching node data from url 'ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpwYXNzd29yZA@www.example.com:1080#Example'.
+2025/08/13 Wed 15:44:38.020911 [3537259 10739128][VERB] Received Link.
+2025/08/13 Wed 15:44:38.020980 [3537259 10739128][INFO] Generate target: Clash
+2025/08/13 Wed 15:44:38.033001 [3537259 10739128][WARN] Failed to fetch ruleset or ruleset is empty: 'rules/DivineEngine/Surge/Ruleset/Guard/Hijacking.list'!
+2025/08/13 Wed 15:44:38.033945 [3537259 10739128][WARN] Failed to fetch ruleset or ruleset is empty: 'rules/DivineEngine/Surge/Ruleset/Extra/Telegram/Telegram.list'!
+2025/08/13 Wed 15:44:38.035651 [3537259 10739128][INFO] Generate completed.
+2025/08/13 Wed 15:44:38.041809 [3537259 10739128][INFO] Artifact 'test_profile' generate SUCCESS!
+
+2025/08/13 Wed 15:44:38.041826 [3537259 10739128][INFO] All artifact generated. Exiting...
+2025/08/13 Wed 16:40:44.352930 [3566583 10739128][INFO] SubConverter v0.7.2 starting up..
+]0;SubConverter v0.7.22025/08/13 Wed 16:40:44.357119 [3566583 10739128][INFO] Reading preference settings...
+2025/08/13 Wed 16:40:44.383787 [3566583 10739128][INFO] Updating ruleset url 'rules/LocalAreaNetwork.list' with group '🎯 全球直连'.
+2025/08/13 Wed 16:40:44.385193 [3566583 10739128][INFO] Updating ruleset url 'rules/MSServices.list' with group 'Ⓜ️ 微软服务'.
+2025/08/13 Wed 16:40:44.386605 [3566583 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Unbreak.list' with group '🎯 全球直连'.
+2025/08/13 Wed 16:40:44.387993 [3566583 10739128][INFO] Updating ruleset url 'rules/NobyDa/Surge/AdRule.list' with group '🛑 全球拦截'.
+2025/08/13 Wed 16:40:44.389401 [3566583 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Guard/Hijacking.list' with group '🛑 全球拦截'.
+2025/08/13 Wed 16:40:44.390614 [3566583 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/StreamingMedia/Video/Netflix.list' with group '🎥 NETFLIX'.
+2025/08/13 Wed 16:40:44.391903 [3566583 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/StreamingMedia/Streaming.list' with group '🌍 国外媒体'.
+2025/08/13 Wed 16:40:44.393205 [3566583 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/Bilibili.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 16:40:44.395110 [3566583 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/iQiyi.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 16:40:44.396523 [3566583 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/Letv.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 16:40:44.397923 [3566583 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/MOO.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 16:40:44.399426 [3566583 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/Tencent Video.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 16:40:44.400932 [3566583 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/Youku.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 16:40:44.402145 [3566583 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Extra/Telegram/Telegram.list' with group '📲 电报信息'.
+2025/08/13 Wed 16:40:44.402182 [3566583 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Global.list' with group '🔰 节点选择'.
+2025/08/13 Wed 16:40:44.403654 [3566583 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Extra/Apple/Apple.list' with group '🍎 苹果服务'.
+2025/08/13 Wed 16:40:44.404951 [3566583 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/China.list' with group '🎯 全球直连'.
+2025/08/13 Wed 16:40:44.406360 [3566583 10739128][INFO] Updating ruleset url 'rules/NobyDa/Surge/Download.list' with group '🎯 全球直连'.
+2025/08/13 Wed 16:40:44.407757 [3566583 10739128][INFO] Adding rule 'GEOIP,CN,🎯 全球直连'.
+2025/08/13 Wed 16:40:44.407791 [3566583 10739128][INFO] Adding rule 'FINAL,🐟 漏网之鱼'.
+2025/08/13 Wed 16:40:44.407838 [3566583 10739128][INFO] Reading generator configuration...
+2025/08/13 Wed 16:40:44.409297 [3566583 10739128][INFO] Read generator configuration completed.
+
+2025/08/13 Wed 16:40:44.409309 [3566583 10739128][INFO] Generating all artifacts...
+2025/08/13 Wed 16:40:44.409319 [3566583 10739128][INFO] Generating artifact 'test'...
+2025/08/13 Wed 16:40:44.409373 [3566583 10739128][VERB] Imported 0 item(s).
+2025/08/13 Wed 16:40:44.413793 [3566583 10739128][INFO] Fetching node data from url '../../temp/clash.yaml'.
+2025/08/13 Wed 16:40:44.422096 [3566583 10739128][VERB] Received Link.
+2025/08/13 Wed 16:40:44.422130 [3566583 10739128][VERB] Parsing configuration file data...
+2025/08/13 Wed 16:40:44.426050 [3566583 10739128][VERB] Invalid configuration file!
+2025/08/13 Wed 16:40:44.426063 [3566583 10739128][WARN] The following link doesn't contain any valid node info: ../../temp/clash.yaml
+2025/08/13 Wed 16:40:44.426084 [3566583 10739128][ERRO] Artifact 'test' generate ERROR! Reason: No nodes were found!
+
+2025/08/13 Wed 16:40:44.426094 [3566583 10739128][INFO] Generating artifact 'test_profile'...
+2025/08/13 Wed 16:40:44.427201 [3566583 10739128][INFO] Trying to load profile 'profiles/example_profile.ini'.
+2025/08/13 Wed 16:40:44.427221 [3566583 10739128][INFO] Trying to parse profile 'profiles/example_profile.ini'.
+2025/08/13 Wed 16:40:44.427291 [3566583 10739128][VERB] Imported 0 item(s).
+2025/08/13 Wed 16:40:44.427315 [3566583 10739128][INFO] Fetching node data from url 'ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpwYXNzd29yZA@www.example.com:1080#Example'.
+2025/08/13 Wed 16:40:44.428298 [3566583 10739128][VERB] Received Link.
+2025/08/13 Wed 16:40:44.428365 [3566583 10739128][INFO] Generate target: Clash
+2025/08/13 Wed 16:40:44.441977 [3566583 10739128][WARN] Failed to fetch ruleset or ruleset is empty: 'rules/DivineEngine/Surge/Ruleset/Guard/Hijacking.list'!
+2025/08/13 Wed 16:40:44.442902 [3566583 10739128][WARN] Failed to fetch ruleset or ruleset is empty: 'rules/DivineEngine/Surge/Ruleset/Extra/Telegram/Telegram.list'!
+2025/08/13 Wed 16:40:44.445985 [3566583 10739128][INFO] Generate completed.
+2025/08/13 Wed 16:40:44.454212 [3566583 10739128][INFO] Artifact 'test_profile' generate SUCCESS!
+
+2025/08/13 Wed 16:40:44.454227 [3566583 10739128][INFO] All artifact generated. Exiting...
+2025/08/13 Wed 16:42:11.472974 [3567735 10739128][INFO] SubConverter v0.7.2 starting up..
+]0;SubConverter v0.7.22025/08/13 Wed 16:42:11.476328 [3567735 10739128][INFO] Reading preference settings...
+2025/08/13 Wed 16:42:11.500452 [3567735 10739128][INFO] Updating ruleset url 'rules/LocalAreaNetwork.list' with group '🎯 全球直连'.
+2025/08/13 Wed 16:42:11.501868 [3567735 10739128][INFO] Updating ruleset url 'rules/MSServices.list' with group 'Ⓜ️ 微软服务'.
+2025/08/13 Wed 16:42:11.503168 [3567735 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Unbreak.list' with group '🎯 全球直连'.
+2025/08/13 Wed 16:42:11.504462 [3567735 10739128][INFO] Updating ruleset url 'rules/NobyDa/Surge/AdRule.list' with group '🛑 全球拦截'.
+2025/08/13 Wed 16:42:11.505968 [3567735 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Guard/Hijacking.list' with group '🛑 全球拦截'.
+2025/08/13 Wed 16:42:11.506964 [3567735 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/StreamingMedia/Video/Netflix.list' with group '🎥 NETFLIX'.
+2025/08/13 Wed 16:42:11.508383 [3567735 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/StreamingMedia/Streaming.list' with group '🌍 国外媒体'.
+2025/08/13 Wed 16:42:11.509684 [3567735 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/Bilibili.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 16:42:11.511576 [3567735 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/iQiyi.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 16:42:11.513151 [3567735 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/Letv.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 16:42:11.514561 [3567735 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/MOO.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 16:42:11.516144 [3567735 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/Tencent Video.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 16:42:11.517814 [3567735 10739128][INFO] Updating ruleset url 'rules/lhie1/Surge/Surge 3/Provider/Media/Youku.list' with group '🌏 国内媒体'.
+2025/08/13 Wed 16:42:11.518940 [3567735 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Extra/Telegram/Telegram.list' with group '📲 电报信息'.
+2025/08/13 Wed 16:42:11.518979 [3567735 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Global.list' with group '🔰 节点选择'.
+2025/08/13 Wed 16:42:11.520256 [3567735 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/Extra/Apple/Apple.list' with group '🍎 苹果服务'.
+2025/08/13 Wed 16:42:11.521673 [3567735 10739128][INFO] Updating ruleset url 'rules/DivineEngine/Surge/Ruleset/China.list' with group '🎯 全球直连'.
+2025/08/13 Wed 16:42:11.522983 [3567735 10739128][INFO] Updating ruleset url 'rules/NobyDa/Surge/Download.list' with group '🎯 全球直连'.
+2025/08/13 Wed 16:42:11.524308 [3567735 10739128][INFO] Adding rule 'GEOIP,CN,🎯 全球直连'.
+2025/08/13 Wed 16:42:11.524345 [3567735 10739128][INFO] Adding rule 'FINAL,🐟 漏网之鱼'.
+2025/08/13 Wed 16:42:11.524402 [3567735 10739128][INFO] Reading generator configuration...
+2025/08/13 Wed 16:42:11.525643 [3567735 10739128][INFO] Read generator configuration completed.
+
+2025/08/13 Wed 16:42:11.525656 [3567735 10739128][INFO] Generating all artifacts...
+2025/08/13 Wed 16:42:11.525666 [3567735 10739128][INFO] Generating artifact 'test'...
+2025/08/13 Wed 16:42:11.525722 [3567735 10739128][VERB] Imported 0 item(s).
+2025/08/13 Wed 16:42:11.525792 [3567735 10739128][INFO] Fetching node data from url '../../temp/clash.yaml'.
+2025/08/13 Wed 16:42:11.526921 [3567735 10739128][VERB] Received Link.
+2025/08/13 Wed 16:42:11.526945 [3567735 10739128][VERB] Parsing configuration file data...
+2025/08/13 Wed 16:42:11.528101 [3567735 10739128][VERB] Invalid configuration file!
+2025/08/13 Wed 16:42:11.528114 [3567735 10739128][WARN] The following link doesn't contain any valid node info: ../../temp/clash.yaml
+2025/08/13 Wed 16:42:11.528132 [3567735 10739128][ERRO] Artifact 'test' generate ERROR! Reason: No nodes were found!
+
+2025/08/13 Wed 16:42:11.528142 [3567735 10739128][INFO] Generating artifact 'test_profile'...
+2025/08/13 Wed 16:42:11.529357 [3567735 10739128][INFO] Trying to load profile 'profiles/example_profile.ini'.
+2025/08/13 Wed 16:42:11.529377 [3567735 10739128][INFO] Trying to parse profile 'profiles/example_profile.ini'.
+2025/08/13 Wed 16:42:11.529449 [3567735 10739128][VERB] Imported 0 item(s).
+2025/08/13 Wed 16:42:11.529472 [3567735 10739128][INFO] Fetching node data from url 'ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpwYXNzd29yZA@www.example.com:1080#Example'.
+2025/08/13 Wed 16:42:11.530431 [3567735 10739128][VERB] Received Link.
+2025/08/13 Wed 16:42:11.530510 [3567735 10739128][INFO] Generate target: Clash
+2025/08/13 Wed 16:42:11.542764 [3567735 10739128][WARN] Failed to fetch ruleset or ruleset is empty: 'rules/DivineEngine/Surge/Ruleset/Guard/Hijacking.list'!
+2025/08/13 Wed 16:42:11.543681 [3567735 10739128][WARN] Failed to fetch ruleset or ruleset is empty: 'rules/DivineEngine/Surge/Ruleset/Extra/Telegram/Telegram.list'!
+2025/08/13 Wed 16:42:11.545455 [3567735 10739128][INFO] Generate completed.
+2025/08/13 Wed 16:42:11.550792 [3567735 10739128][INFO] Artifact 'test_profile' generate SUCCESS!
+
+2025/08/13 Wed 16:42:11.550807 [3567735 10739128][INFO] All artifact generated. Exiting...
